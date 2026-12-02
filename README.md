@@ -1,61 +1,24 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sistema Web de Gestión y Control de Inventarios
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Sistema web desarrollado e implementado en producción durante mi estadía profesional de TSU en **Telmex**, diseñado para centralizar el control de activos fijos y mobiliario, automatizar préstamos de equipo y eliminar inconsistencias derivadas del registro manual en hojas de cálculo.
 
-## About Laravel
+## Problema resuelto
+Anteriormente, el control de inventario se realizaba de forma manual en archivos de Excel, lo que provocaba falta de estandarización, confusión entre activos propios y equipos externos o escolares, y errores en la ubicación física de los bienes. Este sistema unificó toda la operación en una plataforma web centralizada con trazabilidad completa.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Funcionalidades principales
+* **Gestión integral de activos:** Registro, clasificación y control de ubicación para bienes muebles y activos fijos, diferenciando pertenencia y estado operativo.
+* **Control de acceso y roles:** Autenticación segura y permisos diferenciados por tipo de usuario.
+* **Administración de catálogos:** Módulos CRUD dinámicos para categorías, ubicaciones, áreas y tipos de equipo.
+* **Módulo de préstamos y asignaciones:** Registro de entradas, salidas y responsables de equipo con historial de movimientos.
+* **Generación de reportes:** Exportación y consulta de reportes estructurados para auditorías y control interno.
+* **Acceso simplificado en red local:** Configuración mediante **mDNS / Bonjour** para permitir el acceso desde dispositivos de la red interna sin depender de direcciones IP estáticas.
+* **Respaldo de base de datos:** Herramientas integradas para generar respaldos periódicos de la información.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Stack Tecnológico
+* **Backend:** PHP, Laravel (Arquitectura MVC)
+* **Base de datos:** MySQL
+* **Frontend:** HTML5, CSS3, JavaScript, Blade Templates
+* **Infraestructura y Red:** mDNS / Bonjour (despliegue en red local)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## Autor
+* **Joshua Durán Ruiz** – [@J0sbec](https://github.com/J0sbec)
