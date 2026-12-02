@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+
+class Usuario extends Model
+{
+    protected $fillable = [
+        'nombre',
+        'password',
+        'id_rol'
+    ];
+
+    public function rol():BelongsTo
+    {
+        return $this->belongsTo(Rol::class, 'id_rol');
+    }
+}
